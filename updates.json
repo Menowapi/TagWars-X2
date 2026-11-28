@@ -1233,6 +1233,13 @@
                         "sha256":  "12CAF4A39E518C043AAFD5620177D0A10DECB0907904CBDF65F13D031B89A22F",
                         "size":  5219,
                         "notes":  "Change: VS screen - the match number under the VS now reads MATCH 2 instead of FIGHT 2 / 10."
+                    },
+                    {
+                        "name":  "X2 Update 2026-11-28 1427",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202611281427/X2-Update-2026-11-28-1427.zip",
+                        "sha256":  "B9B97BB8D90E8E5BAC65CC41CA7BFEF5ABB16BCDF360AFA07BD62D5160875131",
+                        "size":  8527431,
+                        "notes":  "Fix: CVS Felicia - she now leaves the screen when Variable Cross ends instead of staying in.\nNew: Debug overlay (Ctrl+D) redone - easier to read, helpers show which character they belong to, and a helper list shows where you are while cycling.\nNew: Debug overlay stage tags - Ctrl+H switches them between Visible, Selected, All and Off, so invisible helpers no longer clutter the stage.\nNew: Video Settings - Window Size. Pick a 4:3 size for 4:3 screens; the game stays widescreen with black bars, nothing cut off. Auto matches Resolution.\nChange: Video Settings - Aspect Ratio and Keep Aspect Ratio removed. Fights are always widescreen so online matches stay in sync."
                     }
                 ]
 }
