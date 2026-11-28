@@ -1226,6 +1226,13 @@
                         "sha256":  "FEFEC255EEB6ACDC5E861FDBC6897FB14BE258B32726EF219A60A4C0CB324381",
                         "size":  20204,
                         "notes":  "Change: VS screen - the small Match number under the VS is now a bigger FIGHT 2 / 10 bar (Arcade and Online Co-Op Arcade)."
+                    },
+                    {
+                        "name":  "X2 Update 2026-11-28 1245",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202611281245/X2-Update-2026-11-28-1245.zip",
+                        "sha256":  "12CAF4A39E518C043AAFD5620177D0A10DECB0907904CBDF65F13D031B89A22F",
+                        "size":  5219,
+                        "notes":  "Change: VS screen - the match number under the VS now reads MATCH 2 instead of FIGHT 2 / 10."
                     }
                 ]
 }
