@@ -1219,6 +1219,13 @@
                         "sha256":  "5D0FE566E9D0ABF1E515FAA1D71C8C05C517256145FF7DD1058761709D1161A3",
                         "size":  4846,
                         "notes":  "Fix: Online Co-Op Arcade - each player\u0027s profile name now shows on their own character (lifebars, tag names, select and VS screens); the CPU team keeps its character names.\nChange: Online Co-Op Arcade VS screen - the left side says CO-OP and the right side says CPU, and each player\u0027s name shows under the fighter they play."
+                    },
+                    {
+                        "name":  "X2 Update 2026-11-28 1243",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202611281243/X2-Update-2026-11-28-1243.zip",
+                        "sha256":  "FEFEC255EEB6ACDC5E861FDBC6897FB14BE258B32726EF219A60A4C0CB324381",
+                        "size":  20204,
+                        "notes":  "Change: VS screen - the small Match number under the VS is now a bigger FIGHT 2 / 10 bar (Arcade and Online Co-Op Arcade)."
                     }
                 ]
 }
