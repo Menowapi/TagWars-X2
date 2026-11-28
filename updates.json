@@ -1205,6 +1205,13 @@
                         "sha256":  "C6AEB119F47FF3106A44279ACF78E96AB8FD2EA621DAEF2652E7830710D9EDCF",
                         "size":  65753,
                         "notes":  "Fix: Online Co-Op Arcade - both PCs now get the same CPU opponents (the game\u0027s shared online random was not reaching the scripts, so each PC picked its own team and the fight desynced at once)."
+                    },
+                    {
+                        "name":  "X2 Update 2026-11-28 1204",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202611281204/X2-Update-2026-11-28-1204.zip",
+                        "sha256":  "BC5EA5B30F2776E0A1725D6493575C2694C8D14E07E49C7F98D038912E4E92AF",
+                        "size":  41742,
+                        "notes":  ""
                     }
                 ]
 }
