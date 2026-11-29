@@ -1247,6 +1247,13 @@
                         "sha256":  "A113A18427AB4E03A143EB2C84B1D66560FCBFD454F761C92B07D68482692509",
                         "size":  72861,
                         "notes":  "Change: Rush Impact only sends the opponent flying into the wall when they\u0027re closer to it (range shortened).\nChange: Critical Hits on CVS characters now add 12% extra damage instead of 50%. MVC is unchanged.\nBuff: Blood Rage now lasts 7 seconds (was 5), its cooldown is 7 seconds (was 10), and it adds 12.5% damage (was 10%).\nBuff: once your partners are KO\u0027d, Blood Rage lasts 10 seconds, adds 15% damage and its cooldown is 5 seconds.\nFix: Debug overlay (Ctrl+D) - text now sits centred in its boxes, and long lines and helper names are shortened so they no longer run off the screen.\nChange: CVS Micky - damage lowered on several attacks.\nChange: more helpers allowed on screen at once (HelperMax 112, was 56), so effects-heavy characters drop fewer helpers."
+                    },
+                    {
+                        "name":  "X2 Update 2026-11-29 1349",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202611291349/X2-Update-2026-11-29-1349.zip",
+                        "sha256":  "DC881006BA6C8D013FA57E631738D64FE694B7F22DE1DACF597AE08CA4DC2070",
+                        "size":  8510158,
+                        "notes":  "New: Online TRAINING - after you connect, pick TRAINING, then TRAINING VS or CO-OP TRAINING.\nNew: TRAINING VS - practise against your friend online: life and meter refill, nobody gets KO\u0027d, no timer.\nNew: CO-OP TRAINING - you and your friend team up against a random 2-character dummy team that stands still and auto-guards.\nNew: in online training, hold Start for 2 seconds to send both players back to character select (holding Back still leaves the room)."
                     }
                 ]
 }
