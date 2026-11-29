@@ -1240,6 +1240,13 @@
                         "sha256":  "B9B97BB8D90E8E5BAC65CC41CA7BFEF5ABB16BCDF360AFA07BD62D5160875131",
                         "size":  8527431,
                         "notes":  "Fix: CVS Felicia - she now leaves the screen when Variable Cross ends instead of staying in.\nNew: Debug overlay (Ctrl+D) redone - easier to read, helpers show which character they belong to, and a helper list shows where you are while cycling.\nNew: Debug overlay stage tags - Ctrl+H switches them between Visible, Selected, All and Off, so invisible helpers no longer clutter the stage.\nNew: Video Settings - Window Size. Pick a 4:3 size for 4:3 screens; the game stays widescreen with black bars, nothing cut off. Auto matches Resolution.\nChange: Video Settings - Aspect Ratio and Keep Aspect Ratio removed. Fights are always widescreen so online matches stay in sync."
+                    },
+                    {
+                        "name":  "X2 Update 2026-11-29 1205",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202611291205/X2-Update-2026-11-29-1205.zip",
+                        "sha256":  "A113A18427AB4E03A143EB2C84B1D66560FCBFD454F761C92B07D68482692509",
+                        "size":  72861,
+                        "notes":  "Change: Rush Impact only sends the opponent flying into the wall when they\u0027re closer to it (range shortened).\nChange: Critical Hits on CVS characters now add 12% extra damage instead of 50%. MVC is unchanged.\nBuff: Blood Rage now lasts 7 seconds (was 5), its cooldown is 7 seconds (was 10), and it adds 12.5% damage (was 10%).\nBuff: once your partners are KO\u0027d, Blood Rage lasts 10 seconds, adds 15% damage and its cooldown is 5 seconds.\nFix: Debug overlay (Ctrl+D) - text now sits centred in its boxes, and long lines and helper names are shortened so they no longer run off the screen.\nChange: CVS Micky - damage lowered on several attacks.\nChange: more helpers allowed on screen at once (HelperMax 112, was 56), so effects-heavy characters drop fewer helpers."
                     }
                 ]
 }
