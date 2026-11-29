@@ -1254,6 +1254,13 @@
                         "sha256":  "DC881006BA6C8D013FA57E631738D64FE694B7F22DE1DACF597AE08CA4DC2070",
                         "size":  8510158,
                         "notes":  "New: Online TRAINING - after you connect, pick TRAINING, then TRAINING VS or CO-OP TRAINING.\nNew: TRAINING VS - practise against your friend online: life and meter refill, nobody gets KO\u0027d, no timer.\nNew: CO-OP TRAINING - you and your friend team up against a random 2-character dummy team that stands still and auto-guards.\nNew: in online training, hold Start for 2 seconds to send both players back to character select (holding Back still leaves the room)."
+                    },
+                    {
+                        "name":  "X2 Update 2026-11-29 1423",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202611291423/X2-Update-2026-11-29-1423.zip",
+                        "sha256":  "2C15C719FE5FB863F493058C83FFA3F1773BDB333CF1F4293A4906695CA9EAE5",
+                        "size":  54621,
+                        "notes":  "Change: Table Room members list - every player\u0027s ping now shows their own connection, and everyone in the room sees the same numbers.\nChange: Online matches - the ping above the timer is gone. Each player\u0027s own connection now shows above their point character\u0027s portrait, so you can see who has the good or bad connection."
                     }
                 ]
 }
