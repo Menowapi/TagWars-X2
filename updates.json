@@ -1275,6 +1275,13 @@
                         "sha256":  "3F1A519552F1B568726E29F47878CFDFBEE68230F12FE96F4316A3E52AB68FA8",
                         "size":  8537187,
                         "notes":  "New: 2v2 online with 4 players at a table room. Sit in the partner seats (P3 / P4) and each of you plays your own character from your own PC - 2 VS 2, or 1 VS 2 with three players.\nNew: In a 3-4 player table match, every player picks their own character on their own PC, and all 4 names show on the lifebars and in the team lists.\nNew: In a 3-4 player table match, any two PCs that can\u0027t link directly are connected through a relay server automatically."
+                    },
+                    {
+                        "name":  "X2 Update 2026-11-30 1453",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202611301453/X2-Update-2026-11-30-1453.zip",
+                        "sha256":  "4C0897D4B9FD5D0C78F9BF73B4E9FD801CA0B2D27017D70C96403BC666AC823F",
+                        "size":  8525183,
+                        "notes":  "Changed: 1v1 online matches now use the same Cloudflare relay as 4 player tables when two PCs can\u0027t link directly. The old Virginia relay rooms are no longer used for play (watching a match still uses it for now)."
                     }
                 ]
 }
