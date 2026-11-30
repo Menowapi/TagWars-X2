@@ -1303,6 +1303,13 @@
                         "sha256":  "9BA70A6696A66BFD6EDC2A64BFE131A69366CAAC1088C79964EDD4F2880E31DF",
                         "size":  8482616,
                         "notes":  "Fixed: Online matches no longer link through VPN programs like Radmin VPN or Hamachi when they\u0027re installed. Those links went through the VPN\u0027s own servers and played with heavy lag; the home network or a direct internet link is used instead."
+                    },
+                    {
+                        "name":  "X2 Update 2026-11-30 1534",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202611301534/X2-Update-2026-11-30-1534.zip",
+                        "sha256":  "F3D0482FD816A242BD76DE60DDA9FF4431D5702EA9B82ECE75DA1E171413CB6F",
+                        "size":  8488302,
+                        "notes":  "Fixed: The ping above each portrait in online fights now shows the real ping between the two PCs in the match. It used to show each player\u0027s ping to the room server, which runs far away and read 250+ even on fast links."
                     }
                 ]
 }
