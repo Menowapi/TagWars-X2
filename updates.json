@@ -1268,6 +1268,13 @@
                         "sha256":  "F2D8B747767724EE3AFB45CCA5F0ED47BE831A9FB9CF0D77226B95DA855EDC35",
                         "size":  8549869,
                         "notes":  "New: Updates now install before the game opens. Start TagWars X2.exe as usual - when an update is out, a small update window downloads and installs it, then starts the game by itself and shows the patch notes.\nChange: No more restarting in the middle of a session. An update that comes out while you play downloads in the background and installs the next time you start the game. Online still needs the latest version.\nChange: The launcher file moved out of the main folder (now in the launcher folder). Just start TagWars X2.exe - if you made a shortcut to the old launcher file, point it at TagWars X2.exe instead."
+                    },
+                    {
+                        "name":  "X2 Update 2026-11-30 1334",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202611301334/X2-Update-2026-11-30-1334.zip",
+                        "sha256":  "3F1A519552F1B568726E29F47878CFDFBEE68230F12FE96F4316A3E52AB68FA8",
+                        "size":  8537187,
+                        "notes":  "New: 2v2 online with 4 players at a table room. Sit in the partner seats (P3 / P4) and each of you plays your own character from your own PC - 2 VS 2, or 1 VS 2 with three players.\nNew: In a 3-4 player table match, every player picks their own character on their own PC, and all 4 names show on the lifebars and in the team lists.\nNew: In a 3-4 player table match, any two PCs that can\u0027t link directly are connected through a relay server automatically."
                     }
                 ]
 }
