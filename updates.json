@@ -1289,6 +1289,13 @@
                         "sha256":  "0FF3C2ABA907742D5CF95C486FBC63DA729D552D6CDCCCF1EAD4E08AF8CB8585",
                         "size":  55480,
                         "notes":  "Changed: In the online menu after connecting, TAGWARS now opens its own menu with TAG VS, META WORLD and TURNS VS, like TRAINING does."
+                    },
+                    {
+                        "name":  "X2 Update 2026-11-30 1508",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202611301508/X2-Update-2026-11-30-1508.zip",
+                        "sha256":  "3823CAAFDC3D0A9FFDBF8B531C5F7093D93FC5C6A33057DCCB0BDA96DD752B75",
+                        "size":  51154,
+                        "notes":  "Changed: In the online menu after connecting, TAGWARS now opens its own menu with TAGWARS, META WORLD and TURNS VS, like TRAINING does."
                     }
                 ]
 }
