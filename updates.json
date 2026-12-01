@@ -1338,6 +1338,13 @@
                         "sha256":  "2729C43EAE5C560D0F7C2AB18B4A4F04578A05E5530F7469710C47D6731DF2B0",
                         "size":  36424,
                         "notes":  "Change: Battle menu: Vs Co-Op is now called 4P Co-Op and comes before Tournament, and Vs CPU is no longer on the list.\nChange: Maximilian Dood stage: the stage is a little wider and the camera now follows big jumps up and zooms in and out with the fight."
+                    },
+                    {
+                        "name":  "X2 Update 2026-12-01 1811",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202612011811/X2-Update-2026-12-01-1811.zip",
+                        "sha256":  "EB5BF3A4431C0530574C5ECFB4E1B2666C2BDDFED8989A1C3539DF94E8A5F9FF",
+                        "size":  98498,
+                        "notes":  "Change: Removed 20 unused CVS stages and their music (they were already off the stage list), so the game is about 250 MB smaller.\nNew: CVS stages Pilot Wings, Vineswept Market, Derelict Church, Wilderness Within, Daoban Temple and Keepers of Immortal Dreams now have the same stage transitions as their MVC versions.\nChange: Create a Room no longer has a Rounds option. Rooms start on the game\u0027s normal rounds; the host can change them in the table options.\nChange: In table rooms, the Members list now shows a green square for players in a seat (it was red), and each player\u0027s spot (T1 P1, T1 QUEUE 1, ...) is coloured: blue or red for their side, gold for the queue, grey for watching or idle.\nChange: If a 1v1 online match can\u0027t connect directly, it now falls back to the Virginia relay room again (2v2 tables still use the Cloudflare relay)."
                     }
                 ]
 }
