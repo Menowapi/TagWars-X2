@@ -1324,6 +1324,13 @@
                         "sha256":  "96CD5FF0F350EAB49C9FA3270DD9CCBE6921C94FDBFC23DB1490EAB6E040CDC6",
                         "size":  278842612,
                         "notes":  "New: 24 stages are back from older TagWars builds: YO! Videogames (both CVS and MVC), Luminous Strive, Adrenaline NX, A Forest, Chouhan, YDA GGX Nirvana, Mephisto\u0027s Realm, Aensland Castle, The Train Yard, The Temple, The Shrine, Black Heart\u0027s Lair, Blackheart Stage, Gambling Room, Castle Von Doom, Alkali Cataracts, Burning Shrine Room, Midnight Rush, Mac Donald\u0027s, Bell Tower, Tengokuou Cavern, Training Zone, Training Room and MKvsSF Training Stage. Several of them change to a different stage in rounds 2 and 3.\nNew: Castle Von Doom\u0027s roof now breaks from the fight instead of on a timer. Hard knockdowns crack it (you see the stage\u0027s own cracks spread), and the third one breaks it: both fighters fall with the stage down into Doom\u0027s throne room, and the fight carries on there for the rest of the match.\nNew: Alkali Cataracts\u0027 bridge now breaks from the fight instead of on a timer. Hard knockdowns snap the front railing, then the back railing, and the third one breaks the bridge: both fighters fall with the stage down to the river, and the fight carries on there for the rest of the match.\nNew: Rooms now have a ROUNDS option. Leave it on Game default to use the normal online rounds, or pick 1 to 5 rounds to win, and every match in that room uses it. Set it when you create the room, and the host can change it any time in table options (it takes effect from the next match).\nChange: the Bell Tower stage fatality is turned off for now.\nChange: online matches now log slow frames, to help track down the recent jitter. Gameplay is unchanged."
+                    },
+                    {
+                        "name":  "X2 Update 2026-12-01 1235",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202612011235/X2-Update-2026-12-01-1235.zip",
+                        "sha256":  "16AE030CB7DB04728886584D0775D4634F4DFAA9E42A30E02B150D709597621D",
+                        "size":  7105508,
+                        "notes":  ""
                     }
                 ]
 }
