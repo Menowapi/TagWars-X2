@@ -1331,6 +1331,13 @@
                         "sha256":  "16AE030CB7DB04728886584D0775D4634F4DFAA9E42A30E02B150D709597621D",
                         "size":  7105508,
                         "notes":  ""
+                    },
+                    {
+                        "name":  "X2 Update 2026-12-01 1241",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202612011241/X2-Update-2026-12-01-1241.zip",
+                        "sha256":  "2729C43EAE5C560D0F7C2AB18B4A4F04578A05E5530F7469710C47D6731DF2B0",
+                        "size":  36424,
+                        "notes":  "Change: Battle menu: Vs Co-Op is now called 4P Co-Op and comes before Tournament, and Vs CPU is no longer on the list.\nChange: Maximilian Dood stage: the stage is a little wider and the camera now follows big jumps up and zooms in and out with the fight."
                     }
                 ]
 }
