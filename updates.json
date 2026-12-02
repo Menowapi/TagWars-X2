@@ -1345,6 +1345,13 @@
                         "sha256":  "EB5BF3A4431C0530574C5ECFB4E1B2666C2BDDFED8989A1C3539DF94E8A5F9FF",
                         "size":  98498,
                         "notes":  "Change: Removed 20 unused CVS stages and their music (they were already off the stage list), so the game is about 250 MB smaller.\nNew: CVS stages Pilot Wings, Vineswept Market, Derelict Church, Wilderness Within, Daoban Temple and Keepers of Immortal Dreams now have the same stage transitions as their MVC versions.\nChange: Create a Room no longer has a Rounds option. Rooms start on the game\u0027s normal rounds; the host can change them in the table options.\nChange: In table rooms, the Members list now shows a green square for players in a seat (it was red), and each player\u0027s spot (T1 P1, T1 QUEUE 1, ...) is coloured: blue or red for their side, gold for the queue, grey for watching or idle.\nChange: If a 1v1 online match can\u0027t connect directly, it now falls back to the Virginia relay room again (2v2 tables still use the Cloudflare relay)."
+                    },
+                    {
+                        "name":  "X2 Update 2026-12-02 1024",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202612021024/X2-Update-2026-12-02-1024.zip",
+                        "sha256":  "B2F3A0F4F8F62F37F420687ED31E5F6456B059FF395F8657117D7198B10B5B88",
+                        "size":  12285962,
+                        "notes":  "New: Offline matches show each side\u0027s wins this session above the point character portraits (online still shows ping there).\nNew: Watch timeline while spectating. Press View to open it: jump to the start of any round of any fight in the session (even fights from before you joined), go back 10 seconds, or press Y to GO LIVE.\nNew: Saved online replays get the same timeline: jump to any round of any fight, back 10 seconds, and Y to pause."
                     }
                 ]
 }
