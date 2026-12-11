@@ -1366,6 +1366,13 @@
                         "sha256":  "07BBA37FCD2127B32DB73507C19BD921DA0C2EDC3B727633D81D2A3119CE0511",
                         "size":  67823,
                         "notes":  "Fix: The opening intro video now fits every screen size (it was misaligned on screens that are not 1600x900)."
+                    },
+                    {
+                        "name":  "X2 Update 2026-12-10 1405",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202612101405/X2-Update-2026-12-10-1405.zip",
+                        "sha256":  "9CAA4C0B5E4D0D56A422475911EEFA74036BD306B65790833BF510B0D92D6DDA",
+                        "size":  14252630,
+                        "notes":  ""
                     }
                 ]
 }
