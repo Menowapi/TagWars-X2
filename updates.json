@@ -1443,6 +1443,13 @@
                         "sha256":  "9A7C79C79A0D862C4DA76B348A95BFC36E4A4CE88AC5042FF2F77A46F4F973F9",
                         "size":  24330,
                         "notes":  ""
+                    },
+                    {
+                        "name":  "X2 Update 2026-12-10 1808",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202612101808/X2-Update-2026-12-10-1808.zip",
+                        "sha256":  "D25D7071353CF4E1319A85598C511E4E0D2EAC0F048DB43411B552F051A2D8C6",
+                        "size":  35146,
+                        "notes":  ""
                     }
                 ]
 }
