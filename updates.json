@@ -1450,6 +1450,13 @@
                         "sha256":  "D25D7071353CF4E1319A85598C511E4E0D2EAC0F048DB43411B552F051A2D8C6",
                         "size":  35146,
                         "notes":  ""
+                    },
+                    {
+                        "name":  "X2 Update 2026-12-10 2122",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202612102122/X2-Update-2026-12-10-2122.zip",
+                        "sha256":  "F28C58D93C2BDC2DF81DA4BEFC3591406F5B48081F462F68C148153610DC3FB9",
+                        "size":  19770,
+                        "notes":  "New: Menu screens now change with a random slash transition over Capcom and SNK key art (title, character select, options, VS and more); the art holds on screen for a moment with the TagWars logo in a corner\nNew: Round changes now play a random transition: Ink Brush, or a Diamond Wave in the round winner\u0027s team colour\nNew: Clips menu transitions: the slashes open into one of 22 short animated fight clips (Ryu vs Sagat), then fade into the next screen, with a whoosh as the slashes cut and a boom as the clip hits\nNew: Options \u003e Extra Settings \u003e Visuals: Screen Transitions (Original / Art / Clips) for menus, and Round Transitions for rounds (Off / Random / Ink Brush / Diamond Wave)\nChange: CVS Balrog, Birdie, Kuando, Todoh and Wild Wolf: light normals only chain into each other at the start of a combo, and some chain routes were removed\nChange: CVS Todoh normals do less damage"
                     }
                 ]
 }
