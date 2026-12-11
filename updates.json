@@ -1387,6 +1387,13 @@
                         "sha256":  "694C3C079E5060B476FB27E4E183DE9938B5E073F78F0EB02D7604F6580C1972",
                         "size":  5756734,
                         "notes":  ""
+                    },
+                    {
+                        "name":  "X2 Update 2026-12-10 1432",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202612101432/X2-Update-2026-12-10-1432.zip",
+                        "sha256":  "7F1842E07245039E398BCBFD6BA732DE520A0997749178711FD04F51FE51FF62",
+                        "size":  5733570,
+                        "notes":  ""
                     }
                 ]
 }
