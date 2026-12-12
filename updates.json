@@ -1473,6 +1473,15 @@
                         "sha256":  "F1198B69BF895429053469E5590D1A7D0380FD350A2500EF09B40160B22CE118",
                         "size":  4647998,
                         "notes":  "Fix: X2L: the loading music, intro video music and press-start screen music play again (the X2L updater was removing them).\nFix: TagWars Launcher - updating an older X2 or X2L install no longer gets stuck on UPDATING."
+                    },
+                    {
+                        "name":  "X2 Update 2026-12-11 2109",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202612112109/X2-Update-2026-12-11-2109.zip",
+                        "sha256":  "A873E7BFD0EF15CE9645DE34A478B8542EAB2C2F5ACF352A9B5907D3F6C29757",
+                        "size":  3823440,
+                        "notes":  "Fix: TagWars Launcher - updating an older X2 or X2L install no longer gets stuck on UPDATING (listed in the last update, it arrives with this one).\nFix: TagWars Launcher - it now also goes to the system tray when the game restarts after updating itself, or when you start the game without the launcher.\nFix: TagWars Launcher - when an update fails, it now says why instead of The update stopped before it finished.\nFix: TagWars Launcher - the background video no longer plays while the launcher waits in the system tray.\nChange: TagWars Launcher - DOWNLOAD now installs TagWars X2 and X2L straight from the launcher, with a progress bar, no download sites or unzipping needed.",
+                        "repairIndex":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202612112109/repair_index.txt.gz",
+                        "repairIndexSha256":  "01F28D5FE2CA08C5EAD703DE3A1984B27A84B63AF43D9E052DAAA61A388ACEE2"
                     }
                 ]
 }
