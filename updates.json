@@ -1464,6 +1464,13 @@
                         "sha256":  "0643E9E2E7089F60387444DC74F61372E582B6A11F32472E83FDF2A9B306C7E6",
                         "size":  12915518,
                         "notes":  "New: WATCH \u003e YOUTUBE - browse the TagWars YouTube channel (newest, most viewed, oldest, playlists) and play the videos right inside the game.\nNew: TagWars Launcher.exe - one window for TagWars X2 and X2L: DOWNLOAD, UPDATE or PLAY with one button, CHECK GAME FILES to fix changed or missing files. It shows the latest update, who\u0027s online, the Discord, and TagWars videos to watch, with random TagWars videos playing in the background. While you play it waits in the system tray and comes back when the game closes."
+                    },
+                    {
+                        "name":  "X2 Update 2026-12-11 1923",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202612111923/X2-Update-2026-12-11-1923.zip",
+                        "sha256":  "F1198B69BF895429053469E5590D1A7D0380FD350A2500EF09B40160B22CE118",
+                        "size":  4647998,
+                        "notes":  "Fix: X2L: the loading music, intro video music and press-start screen music play again (the X2L updater was removing them).\nFix: TagWars Launcher - updating an older X2 or X2L install no longer gets stuck on UPDATING."
                     }
                 ]
 }
