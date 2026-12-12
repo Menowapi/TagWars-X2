@@ -1463,7 +1463,9 @@
                         "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202612111841/X2-Update-2026-12-11-1841.zip",
                         "sha256":  "0643E9E2E7089F60387444DC74F61372E582B6A11F32472E83FDF2A9B306C7E6",
                         "size":  12915518,
-                        "notes":  "New: WATCH \u003e YOUTUBE - browse the TagWars YouTube channel (newest, most viewed, oldest, playlists) and play the videos right inside the game.\nNew: TagWars Launcher.exe - one window for TagWars X2 and X2L: DOWNLOAD, UPDATE or PLAY with one button, CHECK GAME FILES to fix changed or missing files. It shows the latest update, who\u0027s online, the Discord, and TagWars videos to watch, with random TagWars videos playing in the background. While you play it waits in the system tray and comes back when the game closes."
+                        "notes":  "New: WATCH \u003e YOUTUBE - browse the TagWars YouTube channel (newest, most viewed, oldest, playlists) and play the videos right inside the game.\nNew: TagWars Launcher.exe - one window for TagWars X2 and X2L: DOWNLOAD, UPDATE or PLAY with one button, CHECK GAME FILES to fix changed or missing files. It shows the latest update, who\u0027s online, the Discord, and TagWars videos to watch, with random TagWars videos playing in the background. While you play it waits in the system tray and comes back when the game closes.",
+                        "repairIndex":  "https://github.com/Menowapi/TagWars-X2/releases/download/repair-base-202612111846/repair_index.txt.gz",
+                        "repairIndexSha256":  "FD22882F2F29926228E348245593E1797F7A1BDC2B9B656480A684BBE948A783"
                     },
                     {
                         "name":  "X2 Update 2026-12-11 1923",
