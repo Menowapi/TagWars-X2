@@ -1545,6 +1545,15 @@
                         "notes":  "Change: Training Menu - Auto Hyper Drive is now Hyper Drive with Normal (the gauge builds like a real match), Refill (refills when it ends, default) and Max (starts by itself whenever it is off)",
                         "repairIndex":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202612162226/repair_index.txt.gz",
                         "repairIndexSha256":  "2D8867DBBF43FF1A4121B3F7100FCAB3DBD06AEF4E7A065071C32F4CABD3E504"
+                    },
+                    {
+                        "name":  "X2 Update 2026-12-16 2229",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202612162229/X2-Update-2026-12-16-2229.zip",
+                        "sha256":  "C35C4648BB052CE91ED89679851E3DEE0C344189798563F825FADB6CFB9239F8",
+                        "size":  16551,
+                        "notes":  "Fix: Hyper Drive - special cancels no longer bring up the Super BG",
+                        "repairIndex":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202612162229/repair_index.txt.gz",
+                        "repairIndexSha256":  "FA4BA8DB17C5670195306673CE9CA41118395CA92A4B1057BF18F5AE988DF286"
                     }
                 ]
 }
