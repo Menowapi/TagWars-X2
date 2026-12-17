@@ -1554,6 +1554,15 @@
                         "notes":  "Fix: Hyper Drive - special cancels no longer bring up the Super BG",
                         "repairIndex":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202612162229/repair_index.txt.gz",
                         "repairIndexSha256":  "FA4BA8DB17C5670195306673CE9CA41118395CA92A4B1057BF18F5AE988DF286"
+                    },
+                    {
+                        "name":  "X2 Update 2026-12-17 1055",
+                        "url":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202612171055/X2-Update-2026-12-17-1055.zip",
+                        "sha256":  "D3B7A15A46F255621990D5CF7A3458C657AAA81A1C0447E9B3255E8482DC84A1",
+                        "size":  114007,
+                        "notes":  "Change: Hyper Drive - combo damage scaling starts a little sooner (half damage past 30% of the life bar instead of 35%, 30% damage past 45% instead of 50%)\nNew: Training Menu - P1 Mode and P2 Mode change each team\u0027s mode (X-Factor, Baroque, Heat Drive...) without going back to character select; the round resets with the new mode\nFix: Players no longer get their position reset mid-fight for no reason (the stuck check thought players near the screen edge on wide screens were off screen)\nFix: Ice Ryu - standing heavy kick hitbox and hurtbox lined up with the kick\nChange: Training - pause now needs a short hold like Versus (no more opening it by accident)",
+                        "repairIndex":  "https://github.com/Menowapi/TagWars-X2/releases/download/u202612171055/repair_index.txt.gz",
+                        "repairIndexSha256":  "86F960BC492CBDC8A415EC5037302EFC85A52345425BA4A0D4A7A9E8D0D4EBF7"
                     }
                 ]
 }
